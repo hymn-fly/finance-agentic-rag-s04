@@ -1,0 +1,41 @@
+{
+ "n_questions": 40,
+ "rows": [
+  {
+   "candidates": 10,
+   "recall@1": 0.575,
+   "recall@5": 0.725,
+   "mrr": 0.639,
+   "latency_ms_avg": 3786.8,
+   "rerank_ms_avg": 3313.8,
+   "ms_per_candidate": 331.38
+  },
+  {
+   "candidates": 20,
+   "recall@1": 0.575,
+   "recall@5": 0.675,
+   "mrr": 0.6464,
+   "latency_ms_avg": 7687.6,
+   "rerank_ms_avg": 7180.2,
+   "ms_per_candidate": 359.01
+  },
+  {
+   "candidates": 30,
+   "recall@1": 0.575,
+   "recall@5": 0.675,
+   "mrr": 0.6408,
+   "latency_ms_avg": 11736.3,
+   "rerank_ms_avg": 11190.4,
+   "ms_per_candidate": 373.01
+  },
+  {
+   "candidates": 50,
+   "recall@1": 0.55,
+   "recall@5": 0.675,
+   "mrr": 0.6253,
+   "latency_ms_avg": 15851.8,
+   "rerank_ms_avg": 15330.8,
+   "ms_per_candidate": 306.62
+  }
+ ]
+}

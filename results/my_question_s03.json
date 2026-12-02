@@ -1,0 +1,37 @@
+{
+  "id": "Q2",
+  "source": "개인 질문",
+  "question": "KB 국민은행 정기예금의 최고금리와 카카오뱅크 정기예금의 최고금리는 어떻게 돼?",
+  "gold_chunk_ids": [
+    "kbstar_deposit_2021#본문#1",
+    "kakao_deposit_2026_pdf#본문#1"
+  ],
+  "quotes": {
+    "kbstar_deposit_2021#본문#1": "● 기본정보 \n최고금리 \n연 0.97 %",
+    "kakao_deposit_2026_pdf#본문#1": "12 개월 이상 24 개월 미만 \n3.60"
+  },
+  "chunk_count": 3694,
+  "runs": {
+    "Dense": {
+      "first_rank": 1,
+      "ranks_by_gold": {
+        "kbstar_deposit_2021#본문#1": 6,
+        "kakao_deposit_2026_pdf#본문#1": 1
+      },
+      "top_ids": [
+        "kakao_deposit_2026_pdf#본문#1",
+        "kakao_deposit_2026_pdf#본문#2",
+        "kakao_deposit_special_2019#본문#2",
+        "kakao_deposit_special_2019#본문#1",
+        "kakao_deposit_2026_txt#본문#4",
+        "kbstar_deposit_2021#본문#1",
+        "kakao_deposit_2026_txt#본문#1",
+        "kbcard_rates_html#본문#13",
+        "kakao_deposit_terms_2024#제1조#1",
+        "kakao_deposit_2026_txt#본문#5"
+      ],
+      "elapsed_ms": 15451.1,
+      "reranked": null
+    }
+  }
+}
